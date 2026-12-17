@@ -1,0 +1,22 @@
+![Lior Altarescu — Senior Backend Engineer, Backend and Applied AI](banner.svg)
+
+I lead a software engineering team at **Wix** and spend most of my time building backend services and developer tools for hundreds of engineering teams.
+
+### What I build
+
+- **AI agents** · I built automation that uses coding agents to fix failing tests and merge conflicts. I also led development of an SRE agent that uses MCP to investigate production issues.
+- **Developer platforms** · I built a system that takes a prompt, coordinates code changes across repositories, and tracks each pull request through deployment.
+- **Database infrastructure** · I led the development team that automated our move to AWS Graviton. We migrated **1,000+ MySQL servers across 160+ clusters** with zero downtime. [Migration story by Shmuel Mekonen ↗](https://www.wix.engineering/post/1-000-servers-160-clusters-30-days-zero-downtime-migrating-wix-s-mysql-fleet-to-graviton)
+
+### Featured Articles
+
+- **[Turning Claude Code Into a Management Platform That Empowers My Team](https://medium.com/wix-engineering/turning-claude-code-into-a-management-platform-that-empowers-my-team-99d6677152bb)**  
+  How I use Claude Code to review pull requests across repositories and investigate production issues.
+- **[How Wix Achieved Seamless MySQL Schema Evolution](https://www.wix.engineering/post/how-wix-achieved-seamless-mysql-schema-evolution-navigating-complex-application-growth-with-zero-do)**  
+  How we automated schema changes so developers could ship them without interrupting production.
+
+### Tools I work with
+
+![TypeScript, Node.js, AWS, Kubernetes, MySQL, MongoDB, Elasticsearch, Kafka and GCP](https://skillicons.dev/icons?i=ts,nodejs,aws,kubernetes,mysql,mongodb,elasticsearch,kafka,gcp&theme=dark)
+
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/lioraltarescu/)
