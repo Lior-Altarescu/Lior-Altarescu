@@ -6,7 +6,7 @@ I lead a software engineering team at **Wix** and spend most of my time building
 
 - **AI agents** · I built automation that uses coding agents to fix failing tests and merge conflicts. I also led development of an SRE agent that uses MCP to investigate production issues.
 - **Developer platforms** · I built a system that takes a prompt, coordinates code changes across repositories, and tracks each pull request through deployment.
-- **Database infrastructure** · I led the development team that automated our move to AWS Graviton. We migrated **1,000+ MySQL servers across 160+ clusters** with zero downtime. [Migration story by Shmuel Mekonen ↗](https://www.wix.engineering/post/1-000-servers-160-clusters-30-days-zero-downtime-migrating-wix-s-mysql-fleet-to-graviton)
+- **Database infrastructure** · I led the development team that automated our move to AWS Graviton. We migrated **1,000+ MySQL servers across 160+ clusters** with zero downtime. [Read the full migration story ↗](https://www.wix.engineering/post/1-000-servers-160-clusters-30-days-zero-downtime-migrating-wix-s-mysql-fleet-to-graviton)
 
 ### Featured Articles
 
