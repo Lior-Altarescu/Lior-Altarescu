@@ -10,6 +10,8 @@ I lead a software engineering team at **Wix** and spend most of my time building
 
 ### Open Source Contributions
 
+[![TypeScript · Open Source Contributor](https://img.shields.io/badge/TypeScript-Open%20Source%20Contributor-3178C6?logo=typescript&logoColor=white)](https://github.com/microsoft/TypeScript/pull/65506)
+
 Contributed a compiler diagnostic improvement to [TypeScript (#65506)](https://github.com/microsoft/TypeScript/pull/65506), included in [v7.1.2](https://github.com/microsoft/TypeScript/releases/tag/v7.1.2).
 
 ### Featured Articles
