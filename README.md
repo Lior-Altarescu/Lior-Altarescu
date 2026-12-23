@@ -8,6 +8,12 @@ I lead a software engineering team at **Wix** and spend most of my time building
 - **Developer platforms** · I built a system that takes a prompt, coordinates code changes across repositories, and tracks each pull request through deployment.
 - **Database infrastructure** · I led the development team that automated our move to AWS Graviton. We migrated **1,000+ MySQL servers across 160+ clusters** with zero downtime. [Read the full migration story ↗](https://www.wix.engineering/post/1-000-servers-160-clusters-30-days-zero-downtime-migrating-wix-s-mysql-fleet-to-graviton)
 
+### Open Source Contributions
+
+[![TypeScript · Open Source Contributor](https://img.shields.io/badge/TypeScript-Open%20Source%20Contributor-3178C6?logo=typescript&logoColor=white)](https://github.com/microsoft/TypeScript/pull/65506)
+
+- **[Microsoft TypeScript · PR #65506](https://github.com/microsoft/TypeScript/pull/65506)** · Improved the compiler diagnostic for interfaces extending constrained type parameters (TS2884). Merged into the official TypeScript repository and included in [TypeScript 7.1.2](https://github.com/microsoft/TypeScript/releases/tag/v7.1.2).
+
 ### Featured Articles
 
 - **[Turning Claude Code Into a Management Platform That Empowers My Team](https://medium.com/wix-engineering/turning-claude-code-into-a-management-platform-that-empowers-my-team-99d6677152bb)**  
