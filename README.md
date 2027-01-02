@@ -10,7 +10,7 @@ I lead a software engineering team at **Wix** and spend most of my time building
 
 ### Developer Tools I Built
 
-- **[MyLiteDB](https://github.com/Lior-Altarescu/mylitedb)** · Run MySQL-compatible integration tests locally and in CI without Docker. [Set up the GitHub Action ↗](https://github.com/Lior-Altarescu/mylitedb#github-action)
+- **[MyLiteDB](https://github.com/Lior-Altarescu/mylitedb)** · Run MySQL-compatible integration tests locally and in CI without Docker. [View on GitHub Marketplace ↗](https://github.com/marketplace/actions/mylitedb-docker-free-mysql-testing)
 - **[BloodTest](https://github.com/Lior-Altarescu/bloodtest)** · Replay saved AI responses in CI to catch prompt regressions without model credentials. [View on GitHub Marketplace ↗](https://github.com/marketplace/actions/bloodtest-ai-eval-gate)
 
 ### Open Source Contributions
