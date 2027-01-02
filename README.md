@@ -19,6 +19,10 @@ I lead a software engineering team at **Wix** and spend most of my time building
 
 Contributed a compiler diagnostic improvement to [TypeScript (#65506)](https://github.com/microsoft/TypeScript/pull/65506), included in [v7.1.2](https://github.com/microsoft/TypeScript/releases/tag/v7.1.2).
 
+[![Listed in Awesome Blood](https://img.shields.io/badge/Awesome_Blood-listed-f13638?style=flat-square&labelColor=171717)](https://github.com/hashgraph-online/awesome-blood#command-line-tools)
+
+I built **[BloodTest](https://github.com/Lior-Altarescu/bloodtest)**, a CLI written in Blood that replays saved AI responses, compares prompts, and catches regressions in CI. It's listed under [Command-Line Tools in Awesome Blood](https://github.com/hashgraph-online/awesome-blood#command-line-tools).
+
 ### Featured Articles
 
 - **[Turning Claude Code Into a Management Platform That Empowers My Team](https://medium.com/wix-engineering/turning-claude-code-into-a-management-platform-that-empowers-my-team-99d6677152bb)**  
