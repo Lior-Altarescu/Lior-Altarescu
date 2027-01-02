@@ -8,6 +8,11 @@ I lead a software engineering team at **Wix** and spend most of my time building
 - **Developer platforms** · I built a system that takes a prompt, coordinates code changes across repositories, and tracks each pull request through deployment.
 - **Database infrastructure** · I led the development team that automated our move to AWS Graviton. We migrated **1,000+ MySQL servers across 160+ clusters** with zero downtime. [Read the full migration story ↗](https://www.wix.engineering/post/1-000-servers-160-clusters-30-days-zero-downtime-migrating-wix-s-mysql-fleet-to-graviton)
 
+### Developer Tools I Built
+
+- **[MyLiteDB](https://github.com/Lior-Altarescu/mylitedb)** · Run MySQL-compatible integration tests locally and in CI without Docker. [Set up the GitHub Action ↗](https://github.com/Lior-Altarescu/mylitedb#github-action)
+- **[BloodTest](https://github.com/Lior-Altarescu/bloodtest)** · Replay saved AI responses in CI to catch prompt regressions without model credentials. [View on GitHub Marketplace ↗](https://github.com/marketplace/actions/bloodtest-ai-eval-gate)
+
 ### Open Source Contributions
 
 [![TypeScript · Open Source Contributor](https://img.shields.io/badge/TypeScript-Open%20Source%20Contributor-3178C6?logo=typescript&logoColor=white)](https://github.com/microsoft/TypeScript/pull/65506)
